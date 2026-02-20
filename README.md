@@ -1,1 +1,2 @@
-# Projeto-5_Aplicativos_moveis
+# Projeto 5
+Projeto voltado para validação em aplicativo móvel utilizando a ferramenta Android Studio.
